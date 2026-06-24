@@ -6,10 +6,14 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     plugins: [react(), tailwindcss()],
+    base: '/ai-agent-analytics-dashboard/',
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
       },
+    },
+    build: {
+      outDir: 'docs',
     },
     server: {
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
