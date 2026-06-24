@@ -1,0 +1,6 @@
+{
+  "name": "AI Agent Analytics Dashboard",
+  "description": "AI中台智能体调用情况展示界面，支持数据多维统计与趋势分析。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
